@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login – Banking Database System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <div>
+        <h1 class="page-title">Banking System Login</h1>
+        <p class="page-subtitle">Customers and employees can log in below.</p>
+      </div>
+      <span class="badge">Figure 2</span>
+    </header>
+
+    <!-- Customer Login -->
+    <section class="card">
+      <div class="card-header">
+        <h2 class="card-title">Customer Login</h2>
+      </div>
+      <form action="customer-login.php" method="post" data-validate="true">
+        <div class="form-group">
+          <label for="customer-username">Username</label>
+          <input id="customer-username" name="username" type="text" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="customer-password">Password</label>
+          <input id="customer-password" name="password" type="password" required>
+          <span class="error-msg"></span>
+        </div>
+        <p class="helper-text">
+          Welcome to Amanda and Hoang's Banking System. Please log in!
+        </p>
+        <div class="btn-row">
+          <button type="submit" class="btn-primary">Login</button>
+          <a href="index.html" class="btn-secondary btn-link">Back to home</a>
+        </div>
+      </form>
+    </section>
+
+    <!-- Employee Login -->
+    <section class="card" style="margin-top: 24px;">
+      <div class="card-header">
+        <h2 class="card-title">Employee Login</h2>
+      </div>
+      <form action="employee-login.php" method="post" data-validate="true">
+        <div class="form-group">
+          <label for="employee-username">Username</label>
+          <input id="employee-username" name="username" type="text" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="employee-password">Password</label>
+          <input id="employee-password" name="password" type="password" required>
+          <span class="error-msg"></span>
+        </div>
+        <p class="helper-text">
+          Employees can log in to manage the system.
+        </p>
+        <div class="btn-row">
+          <button type="submit" class="btn-primary">Login</button>
+          <a href="index.html" class="btn-secondary btn-link">Back to home</a>
+        </div>
+      </form>
+    </section>
+    
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

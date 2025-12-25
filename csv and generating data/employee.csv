@@ -1,0 +1,16 @@
+Employee_ID,Branch_ID,Last_Name,First_Name,Employee_Role,Status,Username,Password
+1,2,Burton,Michelle,Manager,Active,michelle1,pass1
+2,2,Chen,Olivia,Clerk,Active,olivia2,pass2
+3,1,Ibarra,Diane,Auditor,Active,diane3,pass3
+4,2,Stewart,Andrew,Teller,Active,andrew4,pass4
+5,1,Johnson,Joseph,Manager,Active,joseph5,pass5
+6,2,Lamb,Mark,Manager,Active,mark6,pass6
+7,4,Chapman,Craig,Loan_Officer,Active,craig7,pass7
+8,3,Evans,Bryan,Loan_Officer,Active,bryan8,pass8
+9,4,Lam,Scott,Clerk,Active,scott9,pass9
+10,2,Rodriguez,Betty,Teller,Active,betty10,pass10
+11,5,Hughes,Melissa,Teller,Active,melissa11,pass11
+12,1,Stout,William,Teller,Active,william12,pass12
+13,2,Peterson,Karen,Teller,Active,karen13,pass13
+14,2,Patrick,Jennifer,Loan_Officer,Active,jennifer14,pass14
+15,3,Jenkins,Timothy,Teller,Active,timothy15,pass15

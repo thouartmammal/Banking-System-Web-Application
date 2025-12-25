@@ -1,0 +1,6 @@
+Employee_Role,Employee_Type
+Teller,Staff
+Manager,Staff
+Loan_Officer,Staff
+Clerk,Staff
+Auditor,Auditor

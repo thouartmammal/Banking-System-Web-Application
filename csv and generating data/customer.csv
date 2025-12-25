@@ -1,0 +1,21 @@
+Customer_ID,Customer_Type,First_Name,Last_Name,Street,City,State,Nationality,Phone_Number,Email,Date_of_Birth,Username,Password
+1,Individual,Caitlyn,Huff,4843 Michele Viaduct Apt. 036,Lake Regina,TX,USA,+1-361-371-2683x8890,caitlyn.huff@example.com,4/8/1974,caitlyn1,pass1
+2,Individual,Michael,Wade,91840 Amy Ways,New Patrick,OH,USA,7973737144,michael.wade@example.com,1/13/2002,michael2,pass2
+3,Individual,Brooke,Cortez,6174 Castillo Isle Apt. 257,Brittanyview,MO,USA,+1-788-680-8978x89018,brooke.cortez@example.com,9/14/1986,brooke3,pass3
+4,Individual,Tiffany,Bennett,50185 Rebecca Harbors,Jonesside,AL,USA,001-247-243-1134x27768,tiffany.bennett@example.com,12/29/2005,tiffany4,pass4
+5,Individual,Alicia,Sanchez,545 Whitney Glen,Kennedychester,PA,USA,+1-521-556-6307x0315,alicia.sanchez@example.com,6/1/1990,alicia5,pass5
+6,Individual,Craig,Miller,886 Dawn Rapid,New Kevinmouth,VA,USA,520.837.6899x536,craig.miller@example.com,1/18/1975,craig6,pass6
+7,Individual,Sherry,Brown,2133 Bennett Land,New Georgeburgh,MA,USA,001-913-669-9065x96727,sherry.brown@example.com,4/9/1958,sherry7,pass7
+8,Individual,Mark,Mitchell,8253 Barry Glen,Adrianachester,VT,USA,(514)530-8848x2278,mark.mitchell@example.com,6/15/1989,mark8,pass8
+9,Individual,Christopher,Guerrero,693 Kennedy Road Suite 940,Lake Brandonberg,ID,USA,+1-995-793-9982x4547,christopher.guerrero@example.com,2/6/1965,christopher9,pass9
+10,Individual,Lauren,Matthews,8783 Wilkins Stream Suite 395,Millerhaven,OK,USA,+1-328-953-4613x631,lauren.matthews@example.com,10/18/1986,lauren10,pass10
+11,Individual,Melissa,Johnson,9625 Jacobs Brooks,Port Denise,NE,USA,352-288-7713x399,melissa.johnson@example.com,6/15/1996,melissa11,pass11
+12,Individual,Cody,Miller,676 Lopez Landing,Sydneyfort,AL,USA,951.905.4987x0369,cody.miller@example.com,8/20/1981,cody12,pass12
+13,Individual,Mark,Owens,308 Heather Keys Suite 507,Thomaston,NM,USA,234.539.4315x8496,mark.owens@example.com,1/26/1969,mark13,pass13
+14,Individual,Amy,Nicholson,509 Mcclain Prairie,Tanyaburgh,AL,USA,-4451,amy.nicholson@example.com,3/13/2006,amy14,pass14
+15,Individual,Juan,Adams,148 Clark Plaza Apt. 464,Matthewland,VI,USA,204-753-5817x7413,juan.adams@example.com,5/27/1984,juan15,pass15
+16,Individual,Jaime,Anderson,3185 Sullivan Drive,Waynebury,CT,USA,(293)584-7724x4722,jaime.anderson@example.com,7/10/1962,jaime16,pass16
+17,Individual,Cynthia,Nelson,598 Marcus Port Apt. 151,North Kathrynville,IA,USA,2569487135,cynthia.nelson@example.com,2/13/1962,cynthia17,pass17
+18,Individual,Edwin,Ferguson,7914 Richmond Summit Suite 454,West Michael,KY,USA,-4761,edwin.ferguson@example.com,5/26/1993,edwin18,pass18
+19,Individual,Matthew,Houston,39797 Todd Meadows Apt. 651,Paulmouth,TX,USA,+1-399-446-4694x3415,matthew.houston@example.com,8/21/1992,matthew19,pass19
+20,Individual,Alexander,Burns,5931 Gray Canyon Apt. 049,Brucemouth,OH,USA,001-422-442-2699x86531,alexander.burns@example.com,7/21/1987,alexander20,pass20

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Banking Database System – Login</title>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <div>
+        <h1 class="page-title">Banking Database System</h1>
+        <p class="page-subtitle">Secure, centralised access for customers and staff.</p>
+      </div>
+      <span class="badge">Figure 1 – Login</span>
+    </header>
+
+    <section class="grid grid-2">
+      <!-- Customer Login Card -->
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Customer Login</h2>
+        </div>
+        <p class="card-muted">View your accounts, transactions, and loans.</p>
+        <form action="customer-login.php" method="post">
+          <div class="form-row">
+            <label for="customer-username">Username</label>
+            <input type="text" id="customer-username" name="Username" required>
+          </div>
+          <div class="form-row">
+            <label for="customer-password">Password</label>
+            <input type="password" id="customer-password" name="Password" required>
+          </div>
+          <div class="btn-row">
+            <button type="submit" class="btn-primary">Login</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Staff / Auditor Login Card -->
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Staff & Auditor Login</h2>
+        </div>
+        <p class="card-muted">Employees and auditors can log in with authorised credentials.</p>
+        <form action="employee-login.php" method="post">
+          <div class="form-row">
+            <label for="staff-username">Username</label>
+            <input type="text" id="staff-username" name="Username" required>
+          </div>
+          <div class="form-row">
+            <label for="staff-password">Password</label>
+            <input type="password" id="staff-password" name="Password" required>
+          </div>
+          <div class="btn-row">
+            <button type="submit" class="btn-secondary">Login as Staff / Auditor</button>
+          </div>
+        </form>
+      </div>
+    </section>
+    <section class="grid grid-1">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">View Database Tables</h2>
+        </div>
+        <ul>
+          <li><a href="view-table.php?table=Customer">Customer</a></li>
+          <li><a href="view-table.php?table=Account">Account</a></li>
+          <li><a href="view-table.php?table=Account_Type">Account Type</a></li>
+          <li><a href="view-table.php?table=Bank_Transaction">Bank Transaction</a></li>
+          <li><a href="view-table.php?table=Loan">Loan</a></li>
+          <li><a href="view-table.php?table=Loan_Transaction">Loan Transaction</a></li>
+          <li><a href="view-table.php?table=Loan_Type">Loan Type</a></li>
+          <li><a href="view-table.php?table=Branch">Branch</a></li>
+          <li><a href="view-table.php?table=Employee">Employee</a></li>
+          <li><a href="view-table.php?table=Employee_Role">Employee_Role</a></li>
+          <li><a href="view-table.php?table=Employee_Role">Employee_Type</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

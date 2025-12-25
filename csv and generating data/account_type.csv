@@ -1,0 +1,5 @@
+Account_Type,Interest_Rate,Account_Interest_Change_Frequency
+Savings,1.5,Monthly
+Checking,0.1,Quarterly
+Business,1.0,Monthly
+Student,0.25,Annually
